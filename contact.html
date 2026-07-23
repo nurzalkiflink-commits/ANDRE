@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hubungi Andre untuk mendiskusikan kolaborasi kreatif Anda. Tersedia layanan video editing, graphic design, social media management, dan AI production.">
+  <title>ANDRE | Hubungi Saya & Diskusikan Project Anda</title>
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="header-logo"><img src="assets/logo.png" alt="Kiwari Roleplay Logo" style="height: 38px; width: auto; object-fit: contain; filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.25));"></a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="main-nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="btn-nav-wrapper">
+            <a href="contact.html" class="btn-nav" id="nav-cta-btn">Mulai Project</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- CONTACT HEADER --- -->
+  <section class="section" style="padding-top: 140px; padding-bottom: 20px;">
+    <div class="container">
+      <div class="section-header" style="max-width: 800px; margin-bottom: 40px;">
+        <span class="section-subtitle">Mari Berkolaborasi</span>
+        <h1 class="section-title text-gradient" style="font-size: 3.5rem;">Memulai Projek Baru</h1>
+        <p style="color: var(--text-secondary); line-height: 1.6; font-size: 1.1rem;">
+          Punya ide menarik atau kebutuhan campaign digital? Isi formulir di bawah, dan mari kita diskusikan bagaimana mewujudkannya secara optimal.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CONTACT GRID --- -->
+  <section class="section" style="padding-top: 20px; padding-bottom: 100px;">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left Column: Info -->
+        <div class="contact-info-panel glass-panel">
+          <h2 class="contact-info-title text-gradient">Detail Kontak</h2>
+          <p class="contact-info-desc">
+            Silakan hubungi saya melalui jalur resmi di bawah ini atau isi form inquiry untuk respon lebih cepat.
+          </p>
+
+          <ul class="contact-details-list">
+            <!-- Email -->
+            <li class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-detail-content">
+                <strong>E-mail Resmi</strong>
+                <span>hello@andrecreative.com</span>
+              </div>
+            </li>
+            <!-- Location -->
+            <li class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-detail-content">
+                <strong>Lokasi Operasional</strong>
+                <span>Jakarta, Indonesia (GMT+7)</span>
+              </div>
+            </li>
+            <!-- Working Hours -->
+            <li class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="contact-detail-content">
+                <strong>Jam Kerja</strong>
+                <span>Senin - Jumat | 09.00 - 18.00 WIB</span>
+              </div>
+            </li>
+          </ul>
+
+          <div style="margin-top: 50px;">
+            <span style="font-size: 0.75rem; text-transform: uppercase; color: var(--accent-red); letter-spacing: 0.05em; display: block; margin-bottom: 16px; font-weight: 700;">Temukan Saya Di Media Sosial</span>
+            <div class="footer-socials">
+              <a href="https://instagram.com" class="social-icon" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://tiktok.com" class="social-icon" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+              <a href="https://youtube.com" class="social-icon" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="https://linkedin.com" class="social-icon" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Form -->
+        <div class="contact-form-panel glass-panel">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Nama Lengkap *</label>
+                <input type="text" id="contact-name" class="form-input" placeholder="Masukkan nama Anda" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Alamat Email *</label>
+                <input type="email" id="contact-email" class="form-input" placeholder="contoh@domain.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-phone" class="form-label">Nomor WhatsApp (Opsional)</label>
+                <input type="tel" id="contact-phone" class="form-input" placeholder="0812xxxxxx">
+              </div>
+              <div class="form-group">
+                <label for="contact-budget" class="form-label">Perkiraan Budget Projek</label>
+                <select id="contact-budget" class="form-input" style="appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill=%22%23b0b3c1%22 height=%2224%22 viewBox=%220 0 24 24%22 width=%2224%22 xmlns=%22http://www.w3.org/2000/svg%22><path d=%22M7 10l5 5 5-5z%22/><path d=%22M0 0h24v24H0z%22 fill=%22none%22/></svg>'); background-repeat: no-repeat; background-position: right 15px center; padding-right: 40px;">
+                  <option value="under-5m">&lt; Rp 5 Juta</option>
+                  <option value="5m-15m">Rp 5 Juta - Rp 15 Juta</option>
+                  <option value="15m-50m">Rp 15 Juta - Rp 50 Juta</option>
+                  <option value="above-50m">&gt; Rp 50 Juta</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Focus Areas Presets -->
+            <div class="form-group form-checkbox-group">
+              <span class="form-label">Layanan Yang Dibutuhkan *</span>
+              <div class="checkbox-grid">
+                <label class="checkbox-label" for="cb-video">
+                  <input type="checkbox" id="cb-video" value="Video Editing & Motion">
+                  <span>Video Editing & Motion</span>
+                </label>
+                <label class="checkbox-label" for="cb-design">
+                  <input type="checkbox" id="cb-design" value="Graphic Design & Branding">
+                  <span>Graphic Design & Branding</span>
+                </label>
+                <label class="checkbox-label" for="cb-smm">
+                  <input type="checkbox" id="cb-smm" value="Social Media Management">
+                  <span>Social Media Management</span>
+                </label>
+                <label class="checkbox-label" for="cb-ai">
+                  <input type="checkbox" id="cb-ai" value="AI Creative Production">
+                  <span>AI Creative Production</span>
+                </label>
+                <label class="checkbox-label" for="cb-ads">
+                  <input type="checkbox" id="cb-ads" value="Brand & Ads Campaign">
+                  <span>Brand & Ads Campaign</span>
+                </label>
+                <label class="checkbox-label" for="cb-yt">
+                  <input type="checkbox" id="cb-yt" value="YouTube Creation & SEO">
+                  <span>YouTube Content Creation</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Details -->
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Detail Brief Projek *</label>
+              <textarea id="contact-message" class="form-input" placeholder="Jelaskan kebutuhan projek Anda secara ringkas..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="form-submit-btn" style="width: 100%; margin-top: 10px;">
+              Kirim Inquiry Projek <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="assets/logo.png" alt="Kiwari Roleplay Logo" style="height: 38px; width: auto; object-fit: contain; filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.25));"></a>
+          <p class="footer-desc">
+            Menggabungkan keahlian visual tradisional dengan kekuatan Generative AI untuk menciptakan konten digital premium berkinerja tinggi.
+          </p>
+        </div>
+        <div class="footer-socials">
+          <a href="https://instagram.com" class="social-icon" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://tiktok.com" class="social-icon" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://youtube.com" class="social-icon" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://linkedin.com" class="social-icon" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ANDRE. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- SUCCESS TOAST POPUP (TRIGGERED BY JS) --- -->
+  <div class="form-success-popup" id="success-popup">
+    <div class="form-success-icon"><i class="fa-solid fa-check"></i></div>
+    <div>
+      <h4 style="font-family: var(--font-heading); margin-bottom: 2px;">Inquiry Terkirim!</h4>
+      <p style="font-size: 0.8rem; color: var(--text-secondary);">Terima kasih, saya akan merespon email Anda dalam waktu 1x24 jam.</p>
+    </div>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

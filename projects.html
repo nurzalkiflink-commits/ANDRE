@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi portofolio projek Andre di bidang video editing, motion graphics, branding design, campaign media sosial, dan integrasi Artificial Intelligence.">
+  <title>ANDRE | Projects Portfolio</title>
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="header-logo"><img src="assets/logo.png" alt="Kiwari Roleplay Logo" style="height: 38px; width: auto; object-fit: contain; filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.25));"></a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="main-nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="btn-nav-wrapper">
+            <a href="contact.html" class="btn-nav" id="nav-cta-btn">Mulai Project</a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- --- PROJECTS HEADER --- -->
+  <section class="section" style="padding-top: 140px; padding-bottom: 20px;">
+    <div class="container">
+      <div class="section-header" style="max-width: 800px; margin-bottom: 40px;">
+        <span class="section-subtitle">Galeri Karya</span>
+        <h1 class="section-title text-gradient" style="font-size: 3.5rem;">Projek & Eksplorasi</h1>
+        <p style="color: var(--text-secondary); line-height: 1.6; font-size: 1.1rem;">
+          Pekerjaan terpilih yang menunjukkan penggabungan estetika desain modern, penyuntingan video dinamis, dan pemanfaatan Generative AI secara taktis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FILTER CONTROLS & GALLERY --- -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">Semua Kategori</button>
+        <button class="filter-btn" data-filter="video">Video & Motion</button>
+        <button class="filter-btn" data-filter="design">Graphic Design</button>
+        <button class="filter-btn" data-filter="ai">AI Creative</button>
+        <button class="filter-btn" data-filter="social">Social & Ads</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- --- VIDEO & MOTION CATEGORY (10 Projects) --- -->
+        <!-- Project 1: Shopee Reels -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video social" data-project-id="shopee-reels">
+          <div class="project-media">
+            <img src="assets/project_shopee.jpg" alt="Shopee Reels Commercial" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Shopee+Reels'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Video Editing</span>
+              <span class="project-tag">Social Media</span>
+            </div>
+            <h3 class="project-title">Shopee Commercial Reels</h3>
+            <p class="project-desc">Paket video pendek marketing dengan formula retensi penonton tinggi yang meraih 500k+ views.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 2: Explainer Motion -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video" data-project-id="animated-ads">
+          <div class="project-media">
+            <img src="assets/project_motion.jpg" alt="Fintech Motion Graphics" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Fintech+Motion'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Motion Graphics</span>
+              <span class="project-tag">Animation</span>
+            </div>
+            <h3 class="project-title">Explainer Motion: Fintech App</h3>
+            <p class="project-desc">Video motion graphics edukatif fintech berdurasi 60 detik untuk mengenalkan fitur keuangan UMKM.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 3: AI Trailer -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai video" data-project-id="ai-trailer">
+          <div class="project-media">
+            <img src="assets/project_ai_video.jpg" alt="AI Cinematic Trailer" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=AI+Cinematic+Trailer'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Video</span>
+              <span class="project-tag">Cinematic</span>
+            </div>
+            <h3 class="project-title">Trailer AI: Crimson Odyssey</h3>
+            <p class="project-desc">Trailer film fiksi ilmiah berdurasi pendek yang digenerate sepenuhnya menggunakan AI video tools.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 4: TechVibe YouTube -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video design" data-project-id="youtube-neon">
+          <div class="project-media">
+            <img src="assets/project_youtube.jpg" alt="YouTube Tech Channel" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=YouTube+Tech'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">YouTube Creator</span>
+              <span class="project-tag">Thumbnail Design</span>
+            </div>
+            <h3 class="project-title">TechVibe YouTube System</h3>
+            <p class="project-desc">Pembuatan naskah video, optimasi judul dan tag, serta desain thumbnail visual ber-CTR tinggi.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 5: Travel Bali -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video" data-project-id="travel-bali">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Cinematic+Bali" alt="Cinematic Bali" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Cinematic+Bali'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Video Editing</span>
+              <span class="project-tag">Color Grading</span>
+            </div>
+            <h3 class="project-title">Cinematic Travel: Bali</h3>
+            <p class="project-desc">Editing video perjalanan sinematik dengan visual estetik premium bernuansa teal-and-orange.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 6: GlowUp Ad -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video social" data-project-id="glowup-ad">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=GlowUp+Commercial" alt="GlowUp Ad" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=GlowUp+Ad'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Video Editing</span>
+              <span class="project-tag">Social Ads</span>
+            </div>
+            <h3 class="project-title">GlowUp Cosmetics Commercial</h3>
+            <p class="project-desc">Iklan video vertikal 15 detik bertempo cepat dengan tipografi dinamis untuk sosial media.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 7: Esports Intro -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video" data-project-id="esports-intro">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Esports+Intro" alt="Esports Intro" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Esports+Intro'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Motion Graphics</span>
+              <span class="project-tag">3D FX</span>
+            </div>
+            <h3 class="project-title">Esports Tournament Intro</h3>
+            <p class="project-desc">Animasi pembuka berdurasi 30 detik yang megah untuk event turnamen esports nasional.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 8: Music Video -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video" data-project-id="music-video">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Neon+Dreams+MV" alt="Music Video" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Music+Video'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Video Editing</span>
+              <span class="project-tag">VFX</span>
+            </div>
+            <h3 class="project-title">Music Video: Neon Dreams</h3>
+            <p class="project-desc">Penyuntingan video musik bergenre Synthwave dengan nuansa estetik cyberpunk retro 80-an.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 9: Corp Profile -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video" data-project-id="corp-profile">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=PT+Panca+Tunggal" alt="Corporate Profile" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Corp+Profile'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Video Editing</span>
+              <span class="project-tag">Corporate</span>
+            </div>
+            <h3 class="project-title">PT Panca Tunggal Corporate Profile</h3>
+            <p class="project-desc">Video profil bisnis elegan yang merangkum pencapaian dan visi baru perusahaan.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 10: Cooking Reel -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="video social" data-project-id="cooking-reel">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Delicioso+Kitchen" alt="Delicioso Kitchen" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Cooking+Reel'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Video Editing</span>
+              <span class="project-tag">Social Content</span>
+            </div>
+            <h3 class="project-title">Delicioso Recipe Cooking Reel</h3>
+            <p class="project-desc">Video resep kuliner bertempo cepat bergaya ASMR untuk Instagram & TikTok Reels.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- --- GRAPHIC DESIGN CATEGORY (10 Projects) --- -->
+        <!-- Project 11: Cyberpunk Branding -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="cyberpunk-branding">
+          <div class="project-media">
+            <img src="assets/project_branding.jpg" alt="Obsidian Esports Identity" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Obsidian+Esports'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Branding</span>
+            </div>
+            <h3 class="project-title">Obsidian Esports Rebranding</h3>
+            <p class="project-desc">Rebranding identitas tim esports Indonesia dengan style cyberpunk industrial modern.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 12: Tokopedia Ads -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design social" data-project-id="tokopedia-ads">
+          <div class="project-media">
+            <img src="assets/project_ads.jpg" alt="Tokopedia Social Ads" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Tokopedia+Ads'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Advertising</span>
+            </div>
+            <h3 class="project-title">Tokopedia Campaign Assets</h3>
+            <p class="project-desc">Kampanye media sosial bulanan berupa banner diskon dan visual promo fashion berkonversi tinggi.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 13: Hayam Rebranding -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="hayam-rebranding">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Hayam+Oebroeg" alt="Hayam Oebroeg Rebranding" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Hayam+Oebroeg'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Rebranding</span>
+            </div>
+            <h3 class="project-title">Restaurant Brand: Hayam Oebroeg</h3>
+            <p class="project-desc">Pembaruan identitas visual menyeluruh restoran kuliner khas tradisional untuk segmen milenial.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 14: Cyber Poster -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design ai" data-project-id="cyber-poster">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Cyberpunk+Posters" alt="Cyberpunk Posters" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Cyberpunk+Posters'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">AI Art</span>
+            </div>
+            <h3 class="project-title">Cyberpunk City Poster Series</h3>
+            <p class="project-desc">Seri poster dekoratif distopia futuristik berisikan tipografi modern ala Swiss Design.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 15: Kopi Package -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="kopi-package">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Kopi+Nusantara" alt="Kopi Packaging" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Kopi+Package'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Packaging</span>
+            </div>
+            <h3 class="project-title">Premium Package: Kopi Nusantara</h3>
+            <p class="project-desc">Desain kemasan elegan kopi biji arabika dengan ilustrasi motif batik foil emas di atas matte hitam.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 16: EcoTracker UI -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="ecotracker-ui">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=EcoTracker+UI" alt="EcoTracker UI" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=EcoTracker+UI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">UI/UX Design</span>
+              <span class="project-tag">Web Design</span>
+            </div>
+            <h3 class="project-title">EcoTracker Carbon Dashboard UI</h3>
+            <p class="project-desc">Desain antarmuka dashboard monitoring emisi karbon industri dengan grafik data yang bersih.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 17: Annual Report -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="annual-report">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Annual+Report" alt="Annual Report" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Annual+Report'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Editorial</span>
+            </div>
+            <h3 class="project-title">Corporate Annual Report Layout</h3>
+            <p class="project-desc">Perancangan tata letak layout laporan keuangan tahunan korporat yang bersih dan profesional.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 18: Streetwear Apparel -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="streetwear-apparel">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Streetwear+Design" alt="Streetwear Design" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Streetwear+Design'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Apparel</span>
+            </div>
+            <h3 class="project-title">Streetwear Apparel: Rage & Grace</h3>
+            <p class="project-desc">Desain grafis bertema gothic-industrial untuk disablon pada produk kaos oversize dan hoodie.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 19: Book Cover -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design ai" data-project-id="book-cover">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Lembah+Bayang" alt="Book Cover" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Book+Cover'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">AI Art</span>
+            </div>
+            <h3 class="project-title">Book Cover: Lembah Bayang-Bayang</h3>
+            <p class="project-desc">Desain sampul novel fantasi-thriller yang mengombinasikan visual AI dan olah teks digital.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 20: Metaverse Icons -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="design" data-project-id="metaverse-icons">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Neo+Icons+Set" alt="Metaverse Icons" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Metaverse+Icons'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Graphic Design</span>
+              <span class="project-tag">Iconography</span>
+            </div>
+            <h3 class="project-title">Metaverse Neo Isometric Icon Set</h3>
+            <p class="project-desc">Set 50 ikon isometrik modern dengan warna gradasi neon menyala untuk interface Web3.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- --- AI CREATIVE CATEGORY (10+ Projects) --- -->
+        <!-- Project 21: AI Fashion -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai design" data-project-id="ai-fashion">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=AI+Fashion+Shoot" alt="AI Fashion Shoot" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=AI+Fashion'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Art</span>
+              <span class="project-tag">Creative Concept</span>
+            </div>
+            <h3 class="project-title">AI Fashion Catalogue Concept</h3>
+            <p class="project-desc">Produksi pemotretan katalog busana cyberpunk avant-garde menggunakan model generated AI.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 22: HyperShoes -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai design" data-project-id="hyper-shoes">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=HyperShoes+Neon" alt="HyperShoes Product" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=HyperShoes+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Product</span>
+              <span class="project-tag">Concept Visualization</span>
+            </div>
+            <h3 class="project-title">Product Visualization: HyperShoes</h3>
+            <p class="project-desc">Render visual konsep sepatu lari futuristik berserat karbon dengan kontrol detail AI.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 23: Silicon Souls Short Film -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai video" data-project-id="silicon-souls">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Silicon+Souls" alt="Silicon Souls Film" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Silicon+Souls+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Video</span>
+              <span class="project-tag">Sci-Fi Short</span>
+            </div>
+            <h3 class="project-title">AI Short Film: Silicon Souls</h3>
+            <p class="project-desc">Produksi film pendek sci-fi di mana seluruh visual, narasi, dan asetnya digenerate lewat AI.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 24: Cyber Temples -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai" data-project-id="cyber-temples">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Cyber+Temples" alt="Cyber Temples" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Cyber+Temples+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Concept</span>
+              <span class="project-tag">Digital Art</span>
+            </div>
+            <h3 class="project-title">Cyber Temple Concept Art Series</h3>
+            <p class="project-desc">Eksplorasi candi nusantara kuno yang dipadu dengan infrastruktur teknologi siber bercahaya merah.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 25: Neon Humans -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai" data-project-id="neon-humans">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Neon+Humans+AI" alt="Neon Humans" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Neon+Humans+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Portrait</span>
+              <span class="project-tag">Hyper-realism</span>
+            </div>
+            <h3 class="project-title">Seni Potret AI: Neon Humans</h3>
+            <p class="project-desc">Galeri seni digital potret manusia berimplan siber dengan pencahayaan neon dramatis.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 26: Aether Watch AI Banner -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai social" data-project-id="aether-watch">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Aether+Watch" alt="Aether Watch" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Aether+Watch+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Ads Visual</span>
+              <span class="project-tag">Social Campaign</span>
+            </div>
+            <h3 class="project-title">AI Advertising: Aether Watch</h3>
+            <p class="project-desc">Materi visual banner iklan komersial jam tangan pintar bertema sci-fi antariksa hasil olahan AI.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 27: Dreamscapes AI Animation -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai video" data-project-id="dreamscapes-reel">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Dreamscapes+AI" alt="Dreamscapes Animation" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Dreamscapes+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Animation</span>
+              <span class="project-tag">VFX</span>
+            </div>
+            <h3 class="project-title">AI Motion Reel: Dreamscapes</h3>
+            <p class="project-desc">Mengubah karya seni lukisan diam menjadi video pemandangan dinamis menggunakan model AI video.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 28: Mars Habitat ArchViz -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai" data-project-id="mars-habitat">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Mars+Habitat+AI" alt="Mars Habitat" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Mars+Habitat+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Concept</span>
+              <span class="project-tag">Architecture</span>
+            </div>
+            <h3 class="project-title">Mars Habitat Interior Design</h3>
+            <p class="project-desc">Eksplorasi visual AI konsep tata ruang interior hunian masa depan bertema planet merah Mars.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 29: Album Art Signal Lost -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="ai design" data-project-id="album-art-ai">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Signal+Lost+Album" alt="Signal Lost Album" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Signal+Lost+AI'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">AI Art</span>
+              <span class="project-tag">Album Design</span>
+            </div>
+            <h3 class="project-title">Album Art: Signal Lost</h3>
+            <p class="project-desc">Visual cover album musik elektronik bergaya gelombang audio abstrak hasil komputasi generatif.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- --- SOCIAL & ADS CATEGORY (10+ Projects) --- -->
+        <!-- Project 30: Kiwari Cafe SMM -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social" data-project-id="kiwari-smm">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Kiwari+Cafe+SMM" alt="Kiwari Cafe" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Kiwari+Cafe+SMM'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Management</span>
+              <span class="project-tag">Social Strategy</span>
+            </div>
+            <h3 class="project-title">Kiwari Cafe Social Media Management</h3>
+            <p class="project-desc">Perencanaan kalender konten bulanan, copywriting, scheduling, dan optimalisasi engagement.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 31: Gamer Setup Ads -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social video" data-project-id="gamer-setup">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=TikTok+Gamer+Setup" alt="TikTok Ads" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Gamer+Setup+Ads'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">TikTok Ads</span>
+              <span class="project-tag">Campaign</span>
+            </div>
+            <h3 class="project-title">TikTok Ads Campaign: Gamer Setup</h3>
+            <p class="project-desc">Pengelolaan materi kreatif dan penayangan iklan berbayar aksesoris gaming dengan CTR tinggi.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 32: Skincare Feed Grid -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social design" data-project-id="skincare-feed">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Skincare+Feed+Grid" alt="Skincare Feed" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Skincare+Feed'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Content Grid</span>
+              <span class="project-tag">Skincare</span>
+            </div>
+            <h3 class="project-title">Instagram Grid Design: Skincare</h3>
+            <p class="project-desc">Perancangan skema template grid post yang estetis dan edukatif untuk produk kosmetik kulit pria.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 33: Meta Lead Gen Ads -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social" data-project-id="realestate-meta">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Meta+Real+Estate" alt="Meta Ads Real Estate" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Real+Estate+Meta'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Meta Ads</span>
+              <span class="project-tag">Lead Gen</span>
+            </div>
+            <h3 class="project-title">Meta Ads: Greenland Real Estate</h3>
+            <p class="project-desc">Kampanye iklan Facebook & Instagram berkonsep kemewahan untuk menjaring calon pembeli perumahan.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 34: TikTok Spark Snack Review -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social video" data-project-id="snack-tiktok">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=TikTok+Spark+Ads" alt="TikTok UGC snack" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=TikTok+UGC'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">TikTok Ads</span>
+              <span class="project-tag">UGC Content</span>
+            </div>
+            <h3 class="project-title">TikTok UGC Ad: Keripik Pedas Snack</h3>
+            <p class="project-desc">Penyuntingan video review snack berciri dinamis untuk promosi TikTok Shop Spark Ads.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 35: BYD Analytics Report -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social" data-project-id="byd-analytics">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=BYD+Analytics" alt="BYD Analytics" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=BYD+Analytics'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Analytics</span>
+              <span class="project-tag">Report Consulting</span>
+            </div>
+            <h3 class="project-title">Social Performance Report: BYD</h3>
+            <p class="project-desc">Laporan analisis performa media sosial bulanan EV BYD menggunakan Looker Studio.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 36: Twitter/X Threads Writing -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social" data-project-id="twitter-threads">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=Twitter+Threads" alt="X Threads Writing" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=Twitter+Threads'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Copywriting</span>
+              <span class="project-tag">X Strategy</span>
+            </div>
+            <h3 class="project-title">X Threads Financial Education</h3>
+            <p class="project-desc">Strategi penulisan untaian edukasi finansial terstruktur untuk meningkatkan engagement organik.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+
+        <!-- Project 37: Z-Fit Launch Integrated Campaign -->
+        <div class="project-card glass-panel glass-panel-interactive" data-category="social ai" data-project-id="zfit-campaign">
+          <div class="project-media">
+            <img src="https://placehold.co/600x480/050508/ff003c?text=ZFit+Launch" alt="ZFit Watch Campaign" onerror="this.src='https://placehold.co/600x480/0c0c0f/e11d48?text=ZFit+Launch'">
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="project-tag">Launch Campaign</span>
+              <span class="project-tag">Social Ads</span>
+            </div>
+            <h3 class="project-title">Integrated Launch: Z-Fit Smartwatch</h3>
+            <p class="project-desc">Kampanye integrasi sosial media lengkap didukung visualisasi AI dramatis untuk launching produk.</p>
+            <a href="#" class="project-link-btn">Lihat Detail <span>→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CTA BANNER --- -->
+  <section class="container section" id="projects-cta">
+    <div class="cta-banner glass-panel">
+      <div class="cta-banner-content">
+        <h2 class="text-gradient">Tertarik Berpartner Dengan Saya?</h2>
+        <p>Hubungi saya untuk memformulasikan konsep, mendiskusikan workflow, dan merancang materi promosi berkinerja tinggi untuk brand Anda.</p>
+        <a href="contact.html" class="btn btn-primary" id="cta-btn-talk">Hubungi Saya Sekarang</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="assets/logo.png" alt="Kiwari Roleplay Logo" style="height: 38px; width: auto; object-fit: contain; filter: drop-shadow(0 0 8px rgba(0, 242, 254, 0.25));"></a>
+          <p class="footer-desc">
+            Menggabungkan keahlian visual tradisional dengan kekuatan Generative AI untuk menciptakan konten digital premium berkinerja tinggi.
+          </p>
+        </div>
+        <div class="footer-socials">
+          <a href="https://instagram.com" class="social-icon" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://tiktok.com" class="social-icon" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://youtube.com" class="social-icon" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://linkedin.com" class="social-icon" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ANDRE. All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- REUSABLE MODAL (TRIGGERED BY JS) --- -->
+  <div class="modal-overlay" id="project-detail-modal" aria-hidden="true" role="dialog">
+    <div class="modal-content glass-panel">
+      <button class="modal-close" aria-label="Close Modal">&times;</button>
+      <div class="modal-media">
+        <div class="modal-media-content"></div>
+      </div>
+      <div class="modal-meta-grid">
+        <div class="modal-info">
+          <span class="modal-info-category text-red" style="font-size: 0.85rem; font-weight:700; text-transform:uppercase; letter-spacing: 0.05em; display:block; margin-bottom:8px;">CATEGORY</span>
+          <h3 class="modal-info-title">Project Title</h3>
+          <p class="modal-description" style="margin-top: 16px;">Description details go here...</p>
+        </div>
+        <div class="modal-sidebar">
+          <ul class="modal-details">
+            <li>
+              <strong>Client</strong>
+              <span id="modal-client">Client Name</span>
+            </li>
+            <li>
+              <strong>Peran</strong>
+              <span id="modal-role">Your Role</span>
+            </li>
+            <li>
+              <strong>Tools</strong>
+              <span id="modal-tools">Tools Used</span>
+            </li>
+            <li>
+              <strong>Waktu</strong>
+              <span id="modal-timeline">Project Timeline</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
